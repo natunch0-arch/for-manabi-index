@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        height: 10%;
+        margin: 0;
+        background-color: azure;
+        border-bottom: 1px solid #aaa;
+
+        .header-logos {
+            display: flex;
+            margin-left: 10px;
+            align-items: center;
+
+            img {
+                width: 50px;
+                height: 50px;
+            }
+
+            h3 {
+                margin-left: 10px;
+            }
+        }
+
+        .header-tags {
+            display: flex;
+            align-items: center;
+        }
+
+        p {
+            margin: 0 20px;
+        }
+    }
+
+    main {
+        margin: 0;
+
+        .top-countainer {
+            background: url("C:/Users/natun/OneDrive/デスクトップ/practice") center center no-repeat;
+            background-size: cover;
+            padding: 150px 0 400px;
+
+            .top-messages {
+                display: flex;
+                flex-direction: column;
+                text-align: center;
+                font-weight: bold;
+                font-size: 20px;
+            }
+        }
+
+        .middle-container {
+            margin: 50px 0 100px;
+
+            /* PC：画像横並び */
+            @media (min-width: 1000px) {
+                .image-contents {
+                    display: flex;
+                    justify-content: center;
+
+                    .image-content {
+                        width: 25%;
+                        margin: 0 10px;
+
+                        img {
+                            max-width: 100%;
+                        }
+
+                        p {
+                            margin: 0;
+                            text-align: center;
+                        }
+                    }
+                }
+            }
+        }   /* ←★ここ！閉じ括弧を追加して正しく修正 */
+
+        /* スマホ：折り返し */
+        @media (max-width: 1000px) {
+            .image-contents {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+
+                .image-content {
+                    width: 50%;
+                    margin-bottom: 30px;
+
+                    img {
+                        max-width: 90%;
+                        padding: 0 5%;
+                    }
+
+                    p {
+                        margin: 0;
+                        text-align: center;
+                    }
+                }
+            }
+        }
+
+        .bottom-container {
+            background-color: darkgray;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 50px 0 100px;
+            text-align: center;
+
+            .reference-site {
+                text-align: center;
+            }
+        }
+    }
+
+    footer {
+        background: url("C:/Users/natun/OneDrive/デスクトップ/practice") center center no-repeat;
+        background-size: cover;
+        padding: 100px 0;
+
+        h3 {
+            text-align: center;
+        }
+    }
+}
