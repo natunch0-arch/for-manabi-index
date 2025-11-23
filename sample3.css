@@ -1,0 +1,35 @@
+header{
+    background-color: aqua;
+}
+
+main{
+    background-color: burlywood;
+}
+.span-test{
+    color: red;
+}
+
+footer{
+    background-color: cornflowerblue;
+}
+
+.font-text{
+    /* font-size: 20px; */
+    /* font-family: serif; */
+    /* line-height: 2; */
+
+    font: 100%/2 serif;
+    text-shadow: red 1px 1px;
+    float: left;
+}
+
+th, td{
+    width: 100px;
+    height: 30px;
+}
+table{
+    border: 1px solid #aaa;
+    padding: 10px 20px 10px 20px;
+    margin: 10px 20px 10px 20px;
+    text-align: center;
+}

@@ -1,0 +1,52 @@
+.box{
+    display: flex;
+    width: 50vw;
+    height: 30vh;
+    border: 2px solid #aaa;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.button-container{
+    width: 200px;
+    text-align: center;
+    margin: 20px;
+    border: 2px solid #aaa;
+}
+
+.button-container:hover{
+    background-color: rgba(250,150, 10, 1);
+}
+
+.img-containers{
+    display: flex;
+}
+
+
+.img-container-position{
+    margin: 10px;
+    position: relative;
+    top: 10px;
+    left: 20px;
+}
+
+.img-container-transform{
+    margin: 10px;
+    transform: scale(1.8);
+    transform: rotate(0.5turn);
+
+}
+
+.transition-container{
+    width: 200px;
+    text-align: center;
+    margin: 20px;
+    border: 2px solid #aaa;
+    transition: background-color 4s;
+}
+
+.transition-container:hover{
+    background-color: aqua;
+}
